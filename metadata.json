@@ -1,5 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/Azure/azure-verified-modules-tools/main/src/Avm.Authoring/Resources/Schemas/v1/avm-module-metadata.schema.json",
+  "moduleId": "avm-utl-interfaces",
+  "repository": "Azure/terraform-azure-avm-utl-interfaces",
   "moduleDisplayName": "AVM Interfaces",
   "moduleDescription": "AVM utility module for implementing interfaces in AzAPI",
   "canonicalType": "interfaces",

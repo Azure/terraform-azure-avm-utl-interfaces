@@ -1,1 +1,0 @@
-# managed identity interface example

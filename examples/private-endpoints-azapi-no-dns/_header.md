@@ -1,1 +1,0 @@
-# private endpoints interface example

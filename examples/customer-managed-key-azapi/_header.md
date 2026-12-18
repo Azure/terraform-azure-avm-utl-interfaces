@@ -1,1 +1,0 @@
-# customer managed key example

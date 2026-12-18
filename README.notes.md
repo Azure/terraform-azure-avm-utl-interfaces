@@ -1,5 +1,3 @@
-# terraform-azure-avm-utl-interfaces
-
 This module helps AzAPI module authors satisfy the interface requirements of Azure Verified Modules.
 It deploys no resources.
 It translates data from the standard variable inputs and generates resource data for AzAPI resources!
